@@ -310,7 +310,7 @@
 |  |
 | ------- |
 | [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
-## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
+## BoyerÃÂ¢ÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
