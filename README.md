@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/u1krsh/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/u1krsh/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/u1krsh/DSA/tree/master/0018-4sum) |
+| [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/u1krsh/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/u1krsh/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
@@ -108,6 +109,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/u1krsh/DSA/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/u1krsh/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0321-create-maximum-number](https://github.com/u1krsh/DSA/tree/master/0321-create-maximum-number) |
 | [0409-longest-palindrome](https://github.com/u1krsh/DSA/tree/master/0409-longest-palindrome) |
@@ -201,6 +203,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [0097-interleaving-string](https://github.com/u1krsh/DSA/tree/master/0097-interleaving-string) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/u1krsh/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0629-k-inverse-pairs-array](https://github.com/u1krsh/DSA/tree/master/0629-k-inverse-pairs-array) |
@@ -312,7 +315,7 @@
 |  |
 | ------- |
 | [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
-## BoyerÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
