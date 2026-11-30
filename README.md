@@ -9,6 +9,7 @@
 | [0018-4sum](https://github.com/u1krsh/DSA/tree/master/0018-4sum) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/u1krsh/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/u1krsh/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [0321-create-maximum-number](https://github.com/u1krsh/DSA/tree/master/0321-create-maximum-number) |
 | [0455-assign-cookies](https://github.com/u1krsh/DSA/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/u1krsh/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -44,6 +45,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/u1krsh/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [0409-longest-palindrome](https://github.com/u1krsh/DSA/tree/master/0409-longest-palindrome) |
 | [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
 | [2428-equal-row-and-column-pairs](https://github.com/u1krsh/DSA/tree/master/2428-equal-row-and-column-pairs) |
@@ -58,6 +60,7 @@
 | ------- |
 | [0015-3sum](https://github.com/u1krsh/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/u1krsh/DSA/tree/master/0018-4sum) |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/u1krsh/DSA/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/u1krsh/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/u1krsh/DSA/tree/master/0561-array-partition) |
@@ -176,6 +179,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [0763-special-binary-string](https://github.com/u1krsh/DSA/tree/master/0763-special-binary-string) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/u1krsh/DSA/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/u1krsh/DSA/tree/master/4209-palindromic-path-queries-in-a-tree) |
@@ -255,6 +259,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [1396-count-servers-that-communicate](https://github.com/u1krsh/DSA/tree/master/1396-count-servers-that-communicate) |
 ## Queue
 |  |
@@ -302,4 +307,8 @@
 |  |
 | ------- |
 | [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
+## BoyerâMoore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
