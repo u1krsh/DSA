@@ -14,6 +14,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/u1krsh/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/u1krsh/DSA/tree/master/0561-array-partition) |
 | [1396-count-servers-that-communicate](https://github.com/u1krsh/DSA/tree/master/1396-count-servers-that-communicate) |
+| [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/u1krsh/DSA/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2012-process-tasks-using-servers](https://github.com/u1krsh/DSA/tree/master/2012-process-tasks-using-servers) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/u1krsh/DSA/tree/master/2418-minimum-sum-of-squared-difference) |
@@ -43,6 +44,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/u1krsh/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
 | [2428-equal-row-and-column-pairs](https://github.com/u1krsh/DSA/tree/master/2428-equal-row-and-column-pairs) |
 | [2892-check-if-array-is-good](https://github.com/u1krsh/DSA/tree/master/2892-check-if-array-is-good) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/u1krsh/DSA/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -293,4 +295,8 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/u1krsh/DSA/tree/master/0561-array-partition) |
+## Design
+|  |
+| ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/u1krsh/DSA/tree/master/1459-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
