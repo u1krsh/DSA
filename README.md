@@ -4,12 +4,14 @@
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
 | [2868-continuous-subarrays](https://github.com/u1krsh/DSA/tree/master/2868-continuous-subarrays) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
 ## String
@@ -31,6 +33,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
 ## Queue
@@ -61,5 +64,14 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
+## BoyerâMoore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
