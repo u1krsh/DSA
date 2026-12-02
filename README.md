@@ -50,6 +50,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [2868-continuous-subarrays](https://github.com/u1krsh/DSA/tree/master/2868-continuous-subarrays) |
 ## Ordered Set
@@ -73,7 +74,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
-## BoyerÃÂ¢ÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂ¢ÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
@@ -86,4 +87,24 @@
 |  |
 | ------- |
 | [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
+## Tree
+|  |
+| ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
+## Design
+|  |
+| ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
+## Binary Tree
+|  |
+| ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
