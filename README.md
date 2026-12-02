@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
+| [0447-number-of-boomerangs](https://github.com/u1krsh/DSA/tree/master/0447-number-of-boomerangs) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
 | [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
@@ -13,6 +14,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
+| [0447-number-of-boomerangs](https://github.com/u1krsh/DSA/tree/master/0447-number-of-boomerangs) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
 ## String
@@ -71,13 +73,14 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
-## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
+## BoyerÃÂ¢ÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
+| [0447-number-of-boomerangs](https://github.com/u1krsh/DSA/tree/master/0447-number-of-boomerangs) |
 | [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
 ## Geometry
 |  |
