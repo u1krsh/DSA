@@ -7,6 +7,7 @@
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
 | [2868-continuous-subarrays](https://github.com/u1krsh/DSA/tree/master/2868-continuous-subarrays) |
 ## Hash Table
 |  |
@@ -70,8 +71,16 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
-## BoyerâMoore Majority Vote Algorithm
+## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
+## Geometry
+|  |
+| ------- |
+| [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
 <!---LeetCode Topics End-->
