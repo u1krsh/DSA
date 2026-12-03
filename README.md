@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
+| [0355-design-twitter](https://github.com/u1krsh/DSA/tree/master/0355-design-twitter) |
 | [0447-number-of-boomerangs](https://github.com/u1krsh/DSA/tree/master/0447-number-of-boomerangs) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
@@ -52,6 +53,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0355-design-twitter](https://github.com/u1krsh/DSA/tree/master/0355-design-twitter) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [2868-continuous-subarrays](https://github.com/u1krsh/DSA/tree/master/2868-continuous-subarrays) |
@@ -76,7 +78,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
-## BoyerÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
@@ -96,6 +98,7 @@
 ## Design
 |  |
 | ------- |
+| [0355-design-twitter](https://github.com/u1krsh/DSA/tree/master/0355-design-twitter) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
 |  |
@@ -121,4 +124,8 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/u1krsh/DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Linked List
+|  |
+| ------- |
+| [0355-design-twitter](https://github.com/u1krsh/DSA/tree/master/0355-design-twitter) |
 <!---LeetCode Topics End-->
