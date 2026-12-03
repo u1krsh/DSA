@@ -8,6 +8,7 @@
 | [0447-number-of-boomerangs](https://github.com/u1krsh/DSA/tree/master/0447-number-of-boomerangs) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1612-avoid-flood-in-the-city](https://github.com/u1krsh/DSA/tree/master/1612-avoid-flood-in-the-city) |
 | [1939-queries-on-number-of-points-inside-a-circle](https://github.com/u1krsh/DSA/tree/master/1939-queries-on-number-of-points-inside-a-circle) |
 | [2868-continuous-subarrays](https://github.com/u1krsh/DSA/tree/master/2868-continuous-subarrays) |
 ## Hash Table
@@ -18,6 +19,7 @@
 | [0447-number-of-boomerangs](https://github.com/u1krsh/DSA/tree/master/0447-number-of-boomerangs) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1612-avoid-flood-in-the-city](https://github.com/u1krsh/DSA/tree/master/1612-avoid-flood-in-the-city) |
 ## String
 |  |
 | ------- |
@@ -56,6 +58,7 @@
 | [0355-design-twitter](https://github.com/u1krsh/DSA/tree/master/0355-design-twitter) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
+| [1612-avoid-flood-in-the-city](https://github.com/u1krsh/DSA/tree/master/1612-avoid-flood-in-the-city) |
 | [2868-continuous-subarrays](https://github.com/u1krsh/DSA/tree/master/2868-continuous-subarrays) |
 ## Ordered Set
 |  |
@@ -69,6 +72,7 @@
 |  |
 | ------- |
 | [1140-distant-barcodes](https://github.com/u1krsh/DSA/tree/master/1140-distant-barcodes) |
+| [1612-avoid-flood-in-the-city](https://github.com/u1krsh/DSA/tree/master/1612-avoid-flood-in-the-city) |
 ## Counting
 |  |
 | ------- |
@@ -78,7 +82,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
-## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
@@ -104,6 +108,7 @@
 |  |
 | ------- |
 | [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
+| [1612-avoid-flood-in-the-city](https://github.com/u1krsh/DSA/tree/master/1612-avoid-flood-in-the-city) |
 ## Binary Tree
 |  |
 | ------- |
