@@ -25,10 +25,12 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/u1krsh/DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/u1krsh/DSA/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/u1krsh/DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
 |  |
 | ------- |
@@ -74,7 +76,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
-## BoyerÃÂÃÂ¢ÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/u1krsh/DSA/tree/master/0169-majority-element) |
@@ -107,4 +109,16 @@
 |  |
 | ------- |
 | [0789-kth-largest-element-in-a-stream](https://github.com/u1krsh/DSA/tree/master/0789-kth-largest-element-in-a-stream) |
+## Graph Theory
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/u1krsh/DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/u1krsh/DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/u1krsh/DSA/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
