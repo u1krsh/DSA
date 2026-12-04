@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## String
 |  |
@@ -14,6 +15,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Linked List
 |  |
 | ------- |
@@ -33,9 +35,30 @@
 ## Array
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
 |  |
 | ------- |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
