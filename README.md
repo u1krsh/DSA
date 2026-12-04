@@ -41,6 +41,7 @@
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+| [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
 |  |
@@ -76,6 +77,7 @@
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+| [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
 ## Pigeonhole Principle
 |  |
 | ------- |
