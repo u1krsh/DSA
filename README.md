@@ -40,6 +40,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
 |  |
@@ -53,6 +54,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -73,6 +75,7 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -81,4 +84,17 @@
 |  |
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+## Binary Search
+|  |
+| ------- |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+## Queue
+|  |
+| ------- |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 <!---LeetCode Topics End-->
