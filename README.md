@@ -49,6 +49,7 @@
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
+| [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
 |  |
@@ -113,6 +114,7 @@
 | ------- |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/u1krsh/DSA/tree/master/0518-coin-change-ii) |
+| [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 ## Breadth-First Search
 |  |
 | ------- |
