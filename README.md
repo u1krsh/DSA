@@ -39,6 +39,7 @@
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/u1krsh/DSA/tree/master/0136-single-number) |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
@@ -119,4 +120,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/u1krsh/DSA/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
