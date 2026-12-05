@@ -39,6 +39,7 @@
 ## Array
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
@@ -102,4 +103,20 @@
 |  |
 | ------- |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
