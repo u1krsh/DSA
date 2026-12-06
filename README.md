@@ -114,6 +114,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/u1krsh/DSA/tree/master/0338-counting-bits) |
 | [0518-coin-change-ii](https://github.com/u1krsh/DSA/tree/master/0518-coin-change-ii) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 ## Breadth-First Search
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/u1krsh/DSA/tree/master/0136-single-number) |
+| [0338-counting-bits](https://github.com/u1krsh/DSA/tree/master/0338-counting-bits) |
 ## Depth-First Search
 |  |
 | ------- |
