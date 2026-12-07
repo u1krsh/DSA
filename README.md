@@ -18,6 +18,7 @@
 | [0022-generate-parentheses](https://github.com/u1krsh/DSA/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/u1krsh/DSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -153,6 +154,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -174,6 +176,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/u1krsh/DSA/tree/master/0022-generate-parentheses) |
+| [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/u1krsh/DSA/tree/master/0401-binary-watch) |
 ## Bracket Sequences
 |  |
@@ -191,4 +194,12 @@
 |  |
 | ------- |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
