@@ -147,6 +147,7 @@
 | ------- |
 | [0136-single-number](https://github.com/u1krsh/DSA/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/u1krsh/DSA/tree/master/0338-counting-bits) |
+| [0401-binary-watch](https://github.com/u1krsh/DSA/tree/master/0401-binary-watch) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -171,6 +172,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/u1krsh/DSA/tree/master/0022-generate-parentheses) |
+| [0401-binary-watch](https://github.com/u1krsh/DSA/tree/master/0401-binary-watch) |
 ## Bracket Sequences
 |  |
 | ------- |
