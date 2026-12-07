@@ -17,5 +17,6 @@ class Solution {
             q = (((q ^ n) / r) >> 2) | n;
         }
         return res;
+
     }
 }
