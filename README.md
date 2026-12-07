@@ -118,6 +118,7 @@
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/u1krsh/DSA/tree/master/0338-counting-bits) |
 | [0518-coin-change-ii](https://github.com/u1krsh/DSA/tree/master/0518-coin-change-ii) |
+| [0806-domino-and-tromino-tiling](https://github.com/u1krsh/DSA/tree/master/0806-domino-and-tromino-tiling) |
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 ## Breadth-First Search
