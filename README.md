@@ -15,6 +15,7 @@
 | ------- |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/u1krsh/DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
@@ -29,6 +30,7 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/u1krsh/DSA/tree/master/0234-palindrome-linked-list) |
+| [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 ## Stack
 |  |
 | ------- |
@@ -116,6 +118,7 @@
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/u1krsh/DSA/tree/master/0338-counting-bits) |
 | [0518-coin-change-ii](https://github.com/u1krsh/DSA/tree/master/0518-coin-change-ii) |
+| [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 ## Breadth-First Search
 |  |
