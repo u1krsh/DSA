@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/u1krsh/DSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -15,6 +16,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/u1krsh/DSA/tree/master/0022-generate-parentheses) |
+| [0076-minimum-window-substring](https://github.com/u1krsh/DSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
@@ -101,6 +103,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/u1krsh/DSA/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 ## Binary Search
