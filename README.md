@@ -9,6 +9,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
+| [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## String
 |  |
@@ -85,6 +86,7 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
+| [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -170,4 +172,12 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/u1krsh/DSA/tree/master/0022-generate-parentheses) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
+## Randomized
+|  |
+| ------- |
+| [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
 <!---LeetCode Topics End-->
