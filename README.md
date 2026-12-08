@@ -50,6 +50,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/u1krsh/DSA/tree/master/0039-combination-sum) |
+| [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [0136-single-number](https://github.com/u1krsh/DSA/tree/master/0136-single-number) |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -125,6 +126,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/u1krsh/DSA/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/u1krsh/DSA/tree/master/0338-counting-bits) |
 | [0518-coin-change-ii](https://github.com/u1krsh/DSA/tree/master/0518-coin-change-ii) |
@@ -195,6 +197,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Tree
 |  |
