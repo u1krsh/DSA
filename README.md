@@ -162,6 +162,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1916-find-center-of-star-graph](https://github.com/u1krsh/DSA/tree/master/1916-find-center-of-star-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
