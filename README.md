@@ -55,6 +55,7 @@
 | [0039-combination-sum](https://github.com/u1krsh/DSA/tree/master/0039-combination-sum) |
 | [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [0136-single-number](https://github.com/u1krsh/DSA/tree/master/0136-single-number) |
+| [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
@@ -144,6 +145,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
@@ -167,6 +169,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
 | [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
@@ -226,10 +229,12 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
 ## String Matching
