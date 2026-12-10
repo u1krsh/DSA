@@ -14,6 +14,7 @@
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
 | [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
+| [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## String
@@ -71,12 +72,14 @@
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
 | [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
+| [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
 |  |
 | ------- |
+| [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/u1krsh/DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Divide and Conquer
