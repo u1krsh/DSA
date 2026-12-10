@@ -67,6 +67,7 @@
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
+| [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
 | [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
@@ -154,6 +155,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
+| [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 ## Knapsack Problem
 |  |
@@ -248,6 +250,7 @@
 | [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
+| [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
 ## String Matching
 |  |
 | ------- |
