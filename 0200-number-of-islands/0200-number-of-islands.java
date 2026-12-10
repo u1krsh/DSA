@@ -1,52 +1,33 @@
 class Solution {
-    public int numIslands(char[][] grid) {
-        if(grid == null  || grid.length == 0 || grid.length == 0){
-            return 0;
-        }
-        int numRow = grid.length;
-        int numCol = grid[0].length;
-        int[][] dirs = {{1,0}, {-1,0}, {0,1}, {0, -1}};
 
-        boolean[][] visited = new boolean[numRow][numCol];
-        int count = 0;
-        for(int r = 0; r< numRow;r++){
-            for(int c=0; c<numCol;c++){
-                if(!visited[r][c] && grid[r][c] == '1'){
-                    bfs(r,c, visited, grid, dirs);
-                    count++;
-                }
-            }
+    private void dfs(int i, int j, char[][] grid, int rows, int  cols,boolean[][] visited){
+
+        if(i <0 || j <0 || i>=rows || j >= cols || visited[i][j] || grid[i][j] != '1'){
+            return;
         }
-        return count;
+        visited[i][j] = true;
+        dfs(i+1, j, grid, rows, cols, visited);
+        dfs(i, j+1, grid, rows, cols, visited);
+        dfs(i-1, j, grid, rows, cols, visited);
+        dfs(i, j-1, grid, rows, cols, visited);
+        
     }
-
-    private void bfs(int row, int col, boolean[][] visited, char[][] grid, int[][] dir){
-        int numRow = grid.length;
-        int numCol = grid[0].length;
-
-        Queue<int[]> queue = new LinkedList<>();
-        queue.offer(new int[]{row, col});
-        visited[row][col] = true;
-        while(!queue.isEmpty()){
-            int[] cell = queue.poll();
-            int r = cell[0];
-            int c = cell[1];
-
-            for(int[] d: dir){
-                int nr = r +d[0];
-                int nc = c + d[1];
-                if(nr < 0 || nc < 0 || nr >=numRow || nc >=numCol){
-                    continue;
+    public int numIslands(char[][] grid) {
+        int rows = grid.length;
+        int cols = grid[0].length;
+        
+        boolean[][] visited = new boolean[rows][cols];
+        int numIs = 0;
+        for(int i = 0;i<rows;i++){
+            for(int j = 0; j<cols;j++){
+                if(grid[i][j] == '1' && !visited[i][j]){
+                    dfs(i,j, grid, rows, cols, visited);
+                    numIs = numIs +1;
                 }
-                if(visited[nr][nc]){
-                    continue;
-                }
-                if(grid[nr][nc] == '0'){
-                    continue;
-                }
-                visited[nr][nc] = true;
-                queue.offer(new int[]{nr,nc});
             }
         }
+
+        return numIs;
+
     }
 }
