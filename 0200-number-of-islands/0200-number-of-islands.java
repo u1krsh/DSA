@@ -1,31 +1,34 @@
 class Solution {
 
-    private void dfs(int i, int j, char[][] grid, boolean[][] visited, int rows, int cols){
-        if(i <0 || j <0 || i >= rows || j >= cols || visited[i][j] || grid[i][j] != '1'){
+    private void dfs(int i, int j, char[][] grid, boolean[][] visited, int n, int m){
+        if(i < 0 || j < 0 || i >= n || j >= m || visited[i][j] || grid[i][j] != '1' ){
             return;
         }
         visited[i][j] = true;
-        dfs(i+1, j, grid, visited, rows, cols);
-        dfs(i, j+1, grid, visited, rows, cols);
-        dfs(i-1, j, grid, visited, rows, cols);
-        dfs(i, j-1, grid, visited, rows, cols);
+        dfs(i+1, j, grid, visited, n, m);
+        dfs(i, j+1, grid, visited, n, m);
+        dfs(i-1, j, grid, visited, n, m);
+        dfs(i, j-1, grid, visited, n, m);
+        
     }
+
+
     public int numIslands(char[][] grid) {
-        int rows= grid.length;
-        int cols = grid[0].length;
+        int n = grid.length;
+        int m = grid[0].length;
+        
+        boolean[][] visited = new boolean[n][m];
 
-        boolean[][] visited = new boolean[rows][cols];
-        int numsIs = 0;
-
-        for(int i =0 ;i<rows;i++){
-            for(int j =0;j<cols;j++){
+        int numIs = 0;
+        for(int i = 0;i<n;i++){
+            for(int j = 0;j<m;j++){
                 if(!visited[i][j] && grid[i][j] == '1'){
-                    dfs(i, j , grid, visited, rows, cols);
-                    numsIs++;
+                    dfs(i ,j , grid, visited, n, m);
+                    numIs++;
                 }
             }
         }
+        return numIs;
 
-        return numsIs;
     }
 }
