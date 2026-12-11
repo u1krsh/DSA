@@ -158,6 +158,7 @@
 | [0322-coin-change](https://github.com/u1krsh/DSA/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
+| [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
 | [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
@@ -186,6 +187,7 @@
 | [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
+| [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
@@ -194,6 +196,7 @@
 | ------- |
 | [0133-clone-graph](https://github.com/u1krsh/DSA/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/u1krsh/DSA/tree/master/0207-course-schedule) |
+| [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
 | [1916-find-center-of-star-graph](https://github.com/u1krsh/DSA/tree/master/1916-find-center-of-star-graph) |
@@ -249,6 +252,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/u1krsh/DSA/tree/master/0200-number-of-islands) |
+| [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
@@ -270,4 +274,12 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/u1krsh/DSA/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
 <!---LeetCode Topics End-->
