@@ -130,6 +130,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/u1krsh/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 ## Queue
 |  |
@@ -284,4 +285,8 @@
 |  |
 | ------- |
 | [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/u1krsh/DSA/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
