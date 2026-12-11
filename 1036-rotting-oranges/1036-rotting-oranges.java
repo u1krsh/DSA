@@ -3,17 +3,19 @@ class Solution {
         int rows = grid.length;
         int cols = grid[0].length;
 
-        boolean visited[][] = new boolean[rows][cols];
+        boolean[][] visited = new boolean[rows][cols];
         Queue<int[]> q = new LinkedList<>();
+
         int fresh = 0;
-        for(int i =0;i<rows;i++){
-            for(int j = 0; j<cols;j++){
+
+        for(int i = 0;i<rows;i++){
+            for(int j = 0;j<cols;j++){
                 if(grid[i][j] == 2) q.add(new int[]{i,j,0});
                 else if(grid[i][j] == 1) fresh++;
             }
         }
 
-        int min = 0;
+        int mins = 0;
 
         while(!q.isEmpty()){
             int[] curr = q.poll();
@@ -21,17 +23,17 @@ class Solution {
 
             if(!visited[r][c]){
                 visited[r][c] = true;
-                min = Math.max(min, time);
-                if(grid[r][c] == 1) fresh--;
-                if(r+1 < rows && !visited[r+1][c] && grid[r+1][c] == 1 ) q.add(new int[]{r+1, c, time+1});
-                if(r-1 >= 0 && !visited[r-1][c] && grid[r-1][c] == 1 ) q.add(new int[]{r-1, c, time +1});
-                if( c+1 < cols && !visited[r][c+1] && grid[r][c+1] == 1 ) q.add(new int[]{r, c+1, time +1 });
-                if(c-1 >= 0 && !visited[r][c-1] && grid[r][c-1] == 1) q.add(new int[]{r, c-1, time+1});
 
+                mins = Math.max(mins, time);
+                if(grid[r][c] == 1 ) fresh--;
 
+                if(r+1 < rows && !visited[r+1][c] && grid[r+1][c] == 1) q.add(new int[]{r+1, c, time+1});
+                if(r-1 >= 0 && !visited[r-1][c] && grid[r-1][c] == 1) q.add(new int[]{r-1, c, time+1});
+                if(c +1 < cols && !visited[r][c+1] && grid[r][c+1] ==1 ) q.add(new int[]{r, c+1, time+1});
+                if(c-1 >=0 && !visited[r][c-1] && grid[r][c-1] ==1) q.add(new int[]{r, c-1, time+1});
             }
-
         }
-        return fresh == 0 ? min : -1;
+
+        return fresh == 0 ? mins : -1;
     }
 }
