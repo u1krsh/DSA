@@ -30,6 +30,7 @@
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/u1krsh/DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4346-subsequence-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4346-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/u1krsh/DSA/tree/master/0234-palindrome-linked-list) |
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
+| [4346-subsequence-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4346-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
