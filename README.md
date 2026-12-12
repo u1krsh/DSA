@@ -36,6 +36,7 @@
 | ------- |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
 |  |
@@ -111,6 +113,7 @@
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -253,6 +256,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
