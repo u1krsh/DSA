@@ -200,6 +200,7 @@
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
+| [2438-find-closest-node-to-given-two-nodes](https://github.com/u1krsh/DSA/tree/master/2438-find-closest-node-to-given-two-nodes) |
 ## Graph Theory
 |  |
 | ------- |
@@ -213,6 +214,7 @@
 | [1916-find-center-of-star-graph](https://github.com/u1krsh/DSA/tree/master/1916-find-center-of-star-graph) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
+| [2438-find-closest-node-to-given-two-nodes](https://github.com/u1krsh/DSA/tree/master/2438-find-closest-node-to-given-two-nodes) |
 ## Eulerian Circuit
 |  |
 | ------- |
