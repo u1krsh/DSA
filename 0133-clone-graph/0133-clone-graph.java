@@ -20,25 +20,28 @@ class Node {
 
 class Solution {
     public Node cloneGraph(Node node) {
-        if(node == null ) return node;
-
+        if(node == null) return null;
+        
         Map<Node, Node> hm = new HashMap<>();
+
         Queue<Node> q = new LinkedList<>();
+
+
         hm.put(node, new Node(node.val));
         q.add(node);
 
         while(!q.isEmpty()){
             Node curr = q.poll();
 
-            for(Node nig : curr.neighbors){
-                if(!hm.containsKey(nig)){
-                    hm.put(nig, new Node(nig.val));
-                    q.add(nig);
+            for(Node v : curr.neighbors){
+                if(!hm.containsKey(v)){
+                    hm.put(v, new Node(v.val));
+                    q.add(v);
                 }
-                hm.get(curr).neighbors.add(hm.get(nig));
+                hm.get(curr).neighbors.add(hm.get(v));
+
             }
         }
         return hm.get(node);
-
     }
 }
