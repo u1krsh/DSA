@@ -27,6 +27,7 @@
 | [0257-binary-tree-paths](https://github.com/u1krsh/DSA/tree/master/0257-binary-tree-paths) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/u1krsh/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
+| [1954-replace-all-digits-with-characters](https://github.com/u1krsh/DSA/tree/master/1954-replace-all-digits-with-characters) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/u1krsh/DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
