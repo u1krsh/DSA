@@ -75,6 +75,7 @@
 | [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
 | [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
+| [2103-find-all-groups-of-farmland](https://github.com/u1krsh/DSA/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/u1krsh/DSA/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
 | [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
@@ -174,6 +175,7 @@
 | [0803-cheapest-flights-within-k-stops](https://github.com/u1krsh/DSA/tree/master/0803-cheapest-flights-within-k-stops) |
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
 | [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
+| [2103-find-all-groups-of-farmland](https://github.com/u1krsh/DSA/tree/master/2103-find-all-groups-of-farmland) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 ## Knapsack Problem
 |  |
@@ -204,6 +206,7 @@
 | [0801-is-graph-bipartite](https://github.com/u1krsh/DSA/tree/master/0801-is-graph-bipartite) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/u1krsh/DSA/tree/master/0803-cheapest-flights-within-k-stops) |
 | [0813-all-paths-from-source-to-target](https://github.com/u1krsh/DSA/tree/master/0813-all-paths-from-source-to-target) |
+| [2103-find-all-groups-of-farmland](https://github.com/u1krsh/DSA/tree/master/2103-find-all-groups-of-farmland) |
 | [2121-find-if-path-exists-in-graph](https://github.com/u1krsh/DSA/tree/master/2121-find-if-path-exists-in-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
 | [2438-find-closest-node-to-given-two-nodes](https://github.com/u1krsh/DSA/tree/master/2438-find-closest-node-to-given-two-nodes) |
@@ -282,6 +285,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/u1krsh/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/u1krsh/DSA/tree/master/0733-flood-fill) |
 | [1036-rotting-oranges](https://github.com/u1krsh/DSA/tree/master/1036-rotting-oranges) |
+| [2103-find-all-groups-of-farmland](https://github.com/u1krsh/DSA/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/u1krsh/DSA/tree/master/2193-count-fertile-pyramids-in-a-land) |
 ## String Matching
 |  |
