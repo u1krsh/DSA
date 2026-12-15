@@ -1,36 +1,37 @@
 class Solution {
     public int orangesRotting(int[][] grid) {
-        int rows = grid.length;
-        int cols = grid[0].length;
+        int n = grid.length;
+        int m = grid[0].length;
 
-        boolean[][] visited = new boolean[rows][cols];
+        boolean[][] visited = new boolean[n][m];
+
         Queue<int[]> q = new LinkedList<>();
 
         int fresh = 0;
-
-        for(int i = 0;i<rows;i++){
-            for(int j = 0;j<cols;j++){
+        for(int i = 0; i<n;i++){
+            for(int j = 0; j<m;j++){
                 if(grid[i][j] == 2) q.add(new int[]{i,j,0});
                 else if(grid[i][j] == 1) fresh++;
             }
         }
 
-        int mins = 0;
+            int mins = 0;
 
         while(!q.isEmpty()){
             int[] curr = q.poll();
-            int r = curr[0], c = curr[1], time = curr[2];
+            int a = curr[0], b = curr[1], time = curr[2];
 
-            if(!visited[r][c]){
-                visited[r][c] = true;
+            if(!visited[a][b]){
+                visited[a][b] = true;
+                mins = Math.max(time, mins);
+                if(grid[a][b] == 1) fresh--;
 
-                mins = Math.max(mins, time);
-                if(grid[r][c] == 1 ) fresh--;
+                if(a + 1 < n && !visited[a+1][b] && grid[a+1][b] == 1) q.add(new int[]{a+1, b, time+1});
+                if(a - 1 >= 0 && !visited[a-1][b] && grid[a-1][b] == 1) q.add(new int[]{a-1, b, time+1});
+                if(b + 1 < m && !visited[a][b+1] && grid[a][b+1] == 1) q.add(new int[]{a, b+1, time+1});
+                if(b - 1  >= 0 && !visited[a][b-1] && grid[a][b-1] == 1) q.add(new int[]{a, b-1, time+1});
+                
 
-                if(r+1 < rows && !visited[r+1][c] && grid[r+1][c] == 1) q.add(new int[]{r+1, c, time+1});
-                if(r-1 >= 0 && !visited[r-1][c] && grid[r-1][c] == 1) q.add(new int[]{r-1, c, time+1});
-                if(c +1 < cols && !visited[r][c+1] && grid[r][c+1] ==1 ) q.add(new int[]{r, c+1, time+1});
-                if(c-1 >=0 && !visited[r][c-1] && grid[r][c-1] ==1) q.add(new int[]{r, c-1, time+1});
             }
         }
 
