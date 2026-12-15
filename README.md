@@ -321,4 +321,5 @@
 | ------- |
 | [0197-rising-temperature](https://github.com/u1krsh/DSA/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/u1krsh/DSA/tree/master/0595-big-countries) |
+| [1827-invalid-tweets](https://github.com/u1krsh/DSA/tree/master/1827-invalid-tweets) |
 <!---LeetCode Topics End-->
