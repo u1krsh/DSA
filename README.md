@@ -81,6 +81,7 @@
 | [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## Simulation
@@ -161,6 +162,7 @@
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/u1krsh/DSA/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Breadth-First Search
 |  |
 | ------- |
