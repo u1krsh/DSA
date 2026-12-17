@@ -84,6 +84,7 @@
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Simulation
 |  |
 | ------- |
@@ -325,4 +326,8 @@
 | [0197-rising-temperature](https://github.com/u1krsh/DSA/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/u1krsh/DSA/tree/master/0595-big-countries) |
 | [1827-invalid-tweets](https://github.com/u1krsh/DSA/tree/master/1827-invalid-tweets) |
+## Enumeration
+|  |
+| ------- |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
