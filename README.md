@@ -80,6 +80,7 @@
 | [2201-valid-arrangement-of-pairs](https://github.com/u1krsh/DSA/tree/master/2201-valid-arrangement-of-pairs) |
 | [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/u1krsh/DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -126,6 +127,7 @@
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/u1krsh/DSA/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [2102-find-the-middle-index-in-array](https://github.com/u1krsh/DSA/tree/master/2102-find-the-middle-index-in-array) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/u1krsh/DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -162,6 +164,7 @@
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/u1krsh/DSA/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/u1krsh/DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Breadth-First Search
@@ -330,4 +333,8 @@
 |  |
 | ------- |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/u1krsh/DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
