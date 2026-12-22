@@ -16,6 +16,7 @@
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
 | [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4133-minimum-generations-to-target-point](https://github.com/u1krsh/DSA/tree/master/4133-minimum-generations-to-target-point) |
 ## String
 |  |
@@ -32,12 +33,14 @@
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/u1krsh/DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4346-subsequence-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4346-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/u1krsh/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
@@ -113,6 +116,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/u1krsh/DSA/tree/master/0347-top-k-frequent-elements) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
 | ------- |
@@ -271,6 +275,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/u1krsh/DSA/tree/master/0055-jump-game) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
