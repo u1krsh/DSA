@@ -14,6 +14,7 @@
 | [0525-contiguous-array](https://github.com/u1krsh/DSA/tree/master/0525-contiguous-array) |
 | [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
 | [1039-find-the-town-judge](https://github.com/u1krsh/DSA/tree/master/1039-find-the-town-judge) |
+| [2340-total-appeal-of-a-string](https://github.com/u1krsh/DSA/tree/master/2340-total-appeal-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/u1krsh/DSA/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -31,6 +32,7 @@
 | [1954-replace-all-digits-with-characters](https://github.com/u1krsh/DSA/tree/master/1954-replace-all-digits-with-characters) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/u1krsh/DSA/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2340-total-appeal-of-a-string](https://github.com/u1krsh/DSA/tree/master/2340-total-appeal-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/u1krsh/DSA/tree/master/2393-match-substring-after-replacement) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/u1krsh/DSA/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/u1krsh/DSA/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -171,6 +173,7 @@
 | [0868-push-dominoes](https://github.com/u1krsh/DSA/tree/master/0868-push-dominoes) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/u1krsh/DSA/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/u1krsh/DSA/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [2340-total-appeal-of-a-string](https://github.com/u1krsh/DSA/tree/master/2340-total-appeal-of-a-string) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/u1krsh/DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-inverse-coin-change](https://github.com/u1krsh/DSA/tree/master/3903-inverse-coin-change) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/u1krsh/DSA/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
