@@ -126,6 +126,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/u1krsh/DSA/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/u1krsh/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0913-random-flip-matrix](https://github.com/u1krsh/DSA/tree/master/0913-random-flip-matrix) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/u1krsh/DSA/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -348,4 +349,8 @@
 |  |
 | ------- |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/u1krsh/DSA/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/u1krsh/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
